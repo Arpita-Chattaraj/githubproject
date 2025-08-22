@@ -30,7 +30,7 @@ const App = () => {
   <a href={r.html_url} target="_blank" rel="noreferrer">
     {r.name}
   </a>{" "}
-  ⭐ {r.stargazers_count} | 🍴 {r.forks_count}
+  ⭐ {r.stargazers_count} 
 </li>
 ))}</ul>
     </div>)}
