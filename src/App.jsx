@@ -26,7 +26,13 @@ const App = () => {
     )}
     {repo.length>0 && (<div>
         <h2>repo</h2>
-        <ul>{repo.map((r)=>(<li key={r.id}><a href ={r.html_url} target="_blank" rel="noref">{r.name}</a></li>))}</ul>
+        <ul>{repo.map((r)=>(<li key={r.id}>
+  <a href={r.html_url} target="_blank" rel="noreferrer">
+    {r.name}
+  </a>{" "}
+  ⭐ {r.stargazers_count} | 🍴 {r.forks_count}
+</li>
+))}</ul>
     </div>)}
     </div>
     
